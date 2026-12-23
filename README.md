@@ -1,6 +1,6 @@
-<a href="https://portfolio-mauve-two-o77v1s9l4d.vercel.app"><img src="banner.svg" alt="Pradeep G, DevOps engineer in Chennai. I keep production afloat." width="100%"></a>
+<a href="https://portfolio-mauve-two-o77v1s9l4d.vercel.app"><img src="banner.svg" alt="Pradeep G, DevOps engineer in Chennai. I build it, ship it, keep it running." width="100%"></a>
 
-I run the production Kubernetes platform behind a clinical AI product, along with its databases, pipelines, monitoring and security. I also host about 140 company and client websites.
+I run the production Kubernetes platform behind an AI product, along with its databases, pipelines, monitoring and security. I also host about 140 company and client websites.
 
 **I can join immediately.** I'm looking for DevOps, SRE or platform engineering work, in Chennai or elsewhere.
 
