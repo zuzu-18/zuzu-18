@@ -19,7 +19,7 @@ Each one breaks something on purpose in GitHub Actions, then checks what happens
 
 ### Also here
 
-- [Serverless resume](https://github.com/zuzu-18/serverless-resume): Firebase Hosting, Cloud Run and Firestore, built with Terraform
+- [Resume site](https://serverless-resume.vercel.app): live on Vercel, with a tested Google Cloud version in Terraform ([code](https://github.com/zuzu-18/serverless-resume))
 - [Chatbot over my notes](https://github.com/zuzu-18/docs-chatbot): PostgreSQL vector search and Gemini, with daily limits and Terraform
 - [Blue/green on Kubernetes](https://github.com/zuzu-18/fluid-devops-challenge): deploys to the idle side, tests it, then switches traffic
 - [Status page](https://github.com/zuzu-18/status-page): checks my sites and the tests above
